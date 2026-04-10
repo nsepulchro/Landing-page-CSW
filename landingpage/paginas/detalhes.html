@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nicolas - Landing Page</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Boldonse", system-ui;
+            background: linear-gradient(135deg, #5f2c82, #9b59b6, #c471ed);
+        }
+
+        /* Cabeçalho */
+
+        header {
+            text-align: center;
+            padding: 40px;
+            color: #FFFFFF;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 40px;
+        }
+
+        header p {
+            font-size: 20px;
+        }
+
+        /* Menu */
+
+        nav {
+            background-color: #4B0082;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: #FFFFFF;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #FFD700;
+        }
+
+        /* Caixa de conteúdo */
+
+        .container {
+            background-color: #F5F5F5;
+            width: 80%;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+        }
+
+        .container h2 {
+            color: #5f2c82;
+        }
+
+        img {
+            width: 150px;
+            border-radius: 50%;
+        }
+
+        .img-git {
+            width: 80px;
+        }
+
+        .img-estel {
+            width: 300px;
+        }
+
+        .table-principal {
+            border-collapse: collapse;
+            width: 400px;
+            margin-top: 20px;
+            font-size: 18px;
+        }
+
+        .th-tipo {
+            background-color: #5f2c82;
+            color: white;
+            padding: 10px;
+        }
+
+        .td-geral {
+            padding: 10px;
+            border-bottom: 1px solid #ccc;
+        }
+
+        .tr-1 {
+            background-color: #f2f2f2;
+        }
+
+        .tr-2 {
+            background-color: #e6d9f2;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1>Nicolas Sepulchro Santos</h1>
+
+    </header>
+
+    <nav>
+
+        <a href="#home">Home</a>
+        <a href="#curriculo">Currículo</a>
+        <a href="#git">GitHub</a>
+        <a href="#servico">Serviços</a>
+        <a href="#cont">Contato</a>
+
+    </nav>
+
+    <div class="container">
+
+        <h2 id="home">Sobre mim</h2>
+
+        <img src="../img/nicolasfundo.jpeg" alt="Minha foto">
+
+        <p>Meu nome é Nicolas Sepulchro Santos. Nasci na cidade de Aracruz - ES e atualmente me mudei para Vila Velha,
+            em busca de oportunidade e da minha formação profissional no curso de Sistemas de Informação</p>
+
+        <p>Meu objetivo profissional é atuar na área de Back-End em algum banco.</p>
+
+        <h2>Meus Hobbies e Habilidades</h2>
+        <p> O que eu mais gosto de fazer no meu tempo livre é tocar instrumentos, no momento sei tocar 5,
+            <strong>bateria, violão, teclado, baixo</strong> e principalmente <strong>flauta tranversal</strong>, a qual
+            toco a 5 anos.
+        </p>
+        <video width="250" controls src="../video/midianicolas.mp4" alt="Video tocando flauta">
+        </video>
+        <p>Também, segue um áudio meu tocando na minha igreja:</p>
+        <audio src="../audio/audionicolas.mp4" controls></audio>
+        <p>Além disso, gosto de jogar <strong>basquete</strong> e treinar na <strong>academia.</strong></p>
+
+        <h2>Vida Acadêmica</h2>
+        <p>Estudei o <strong>Ensino Fundamental 1</strong> na escola EMEF José Marcos Rampinelli, o <strong>Fundamental
+                2</strong> no Centro Educacional Espaço Livre e o <strong>Ensino Médio</strong> no CEA - Centro
+            Educacional de Aracruz, todos em Aracruz.</p>
+        <p>Atualmente estou cursando o curso de Sistemas de Informação na <strong>UVV - Universidade Vila Velha</strong>
+        </p>
+        <h3>Matérias da Faculdade</h3>
+        <ul type="square">
+            <li>Desenvolvimento de Software para Web</li>
+            <li>Design e Desenvolvimento de Banco de Dados</li>
+            <li>Lógica de Programação</li>
+            <li>Experiência e Interface com o Usuario</li>
+            <li>Fundamentos de Tecnologia da Computação</li>
+
+        </ul>
+        <h2 id="curriculo">Currículo</h2>
+        <p>Trabalhei como <strong>Mecânico de Máquinas Industriais</strong> como menor aprendiz pela empresa ESTEL em
+            Aracruz</p>
+        <img src="../img/estel.jpeg" alt="Minha turma Estel" class="img-estel">
+        <p>Conheça mais sobre a Estel <a href="https://www.instagram.com/p/DTRFawpFL7x/?igsh=MTR3N2FyMHJzd2l3bg=="
+                target="_blank"> aqui</a></p>
+        <p>Ainda não tive uma oportunidade na área de Tecnologia, porém, estou apto a Desenvolver páginas web utilizando
+            HTML e CSS, criar tabelas e layouts de site e modelar a base conceitual e lógica de banco de dados</p>
+
+        <h2 id="git"> GitHub</h2>
+        <img src="../img/gitpng.png" width="10" alt="Logo Github" class="img-git">
+        <p>Clique <a href="https://github.com/nsepulchro" target="_blank"> aqui</a> para acessar meus projetos no Github
+        </p>
+
+        <h2 id="servico">Serviços</h2>
+        <table border="1" class="table-principal">
+            <thead>
+                <th class="th-tipo">Tipo de Site</th>
+                <th class="th-tipo">Preço</th>
+            </thead>
+            <tbody>
+                <tr class="tr-1">
+                    <td class="td-geral">HomePages</td>
+                    <td class="td-geral">R$200,00</td>
+                </tr>
+                <tr class="tr-2">
+                    <td class="td-geral">Site Estático 1 a 2 Páginas</td>
+                    <td class="td-geral">R$330,00</td>
+                </tr>
+                <tr class="tr-1">
+                    <td class="td-geral">Site Estático 3 a 5 Páginas</td>
+                    <td class="td-geral">R$650,00</td>
+                </tr>
+                <tr class="tr-2">
+                    <td class="td-geral">Site Estático 5 ou mais Páginas</td>
+                    <td class="td-geral">R$850,00</td>
+                </tr>
+                <tr class="tr-1">
+                    <td class="td-geral">Página Dinâmica</td>
+                    <td class="td-geral">R$1000,00</td>
+                </tr>
+                <tr class="tr-2">
+                    <td class="td-geral">Página Super Avançada</td>
+                    <td class="td-geral">R$1220,00</td>
+                </tr>
+            </tbody>
+
+        </table>
+        <h2 id="cont">Contato</h2>
+        <form action="mailto:nicolas.s.santosti@gmail.com" method="post">
+            <label for="nome"><strong>Nome Completo:</strong></label>
+            <input type="text" name="nome-usuario" id="nome-usuario1" placeholder="Digite seu nome aqui" size="50">
+            <br>
+            <label for="telefone"><strong>Telefone:</strong></label>
+            <input type="tel" id="telefone" name="telefone" placeholder="(27) 99999-9999" size="50">
+            <br>
+            <label for="email"><strong>E-mail:</strong></label>
+            <input type="email" id="email" name="email" size="50" placeholder="exemplo@gmail.com">
+            <br>
+            <label for=""><strong>Pessoa:</strong></label>
+            <select name="Tipo" size="1">
+                <option value="">Selecione</option>
+                <option value="fisica">Física</option>
+                <option value="juri">Jurídica</option>
+            </select>
+            <br>
+            <label for=""><strong>Serviço Desejado:</strong></label>
+            <br>
+            <input type="checkbox" name="home" value="home"> HomePages
+            <br>
+            <input type="checkbox" name="estatico1" value="estatico1"> Site Estático 1 a 2 Páginas
+            <br>
+            <input type="checkbox" name="estatico2" value="estatico2"> Site Estático 3 a 5 Páginas
+            <br>
+            <input type="checkbox" name="estatico3" value="estatico3"> Site Estático 5 ou mais Páginas
+            <br>
+            <input type="checkbox" name="dinamic" value="dinamic"> Página Dinâmica
+            <br>
+            <input type="checkbox" name="avancada" value="avancada"> Página Super Avançada
+            <br>
+            
+            <p><strong>Descrição do Serviço:</strong></p>
+            <textarea name="Descrição do serviço" cols="50" rows="10" placeholder="Escreva aqui" ></textarea>
+            <br>
+        
+            <input type="submit" value="Enviar">
+            <br>
+            <br>
+            
+
+        </form>
+        <a href="../index.html">Voltar para página inicial</a>
+
+
+    </div>
+
+</body>
+
+</html>
